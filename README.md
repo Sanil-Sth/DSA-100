@@ -3,7 +3,7 @@
 100 days of DSA practice. One problem a day, progressively harder. ~~No breaks~~ <- failed this.
 
 **Language:** Python  
-**Start Date:** March 19, 2026  **Resume Date:** December 26, 2026 ( Since, I did two problems and took a 9 month hiatus )
+**Start Date:** March 19, 2026 <br> **Resume Date:** December 26, 2026 ( Since, I did two problems and took a 9 month hiatus )
 
 ---
 
