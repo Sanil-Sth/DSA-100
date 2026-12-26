@@ -20,28 +20,7 @@
 
 ---
 
-## Roadmap
 
-| Phase | Days | Difficulty |
-|-------|------|------------|
-| Foundation | 1 – 20 | Easy |
-| Patterns | 21 – 60 | Medium |
-| Hard Mode | 61 – 100 | Hard |
-
----
-
-## Topics
-
-- Arrays & Strings
-- Trees & Graphs
-- Dynamic Programming
-- Recursion & Backtracking
-- Stack & Queue
-- Sliding Window
-- Binary Search
-- Hashing & Two Pointers
-
----
 
 ## File Structure
 ```
