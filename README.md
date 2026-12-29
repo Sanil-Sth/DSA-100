@@ -22,3 +22,16 @@ Each file has the problem, approach, solution, and complexity notes.
 ---
 
 *Started: March 2026*
+
+## Problems
+
+<!-- PROBLEMS:START -->
+**Solved: 4 / 100**
+
+| Day | Problem | Solution |
+|----:|---------|----------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | [code](day_01_two_sum.py) |
+| 2 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [code](day_02_valid_parenthesis.py) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [code](day_03_longest_substring_wo_repeat.py) |
+| 4 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | [code](day_04_longest_repeating_character_replacement.py) |
+<!-- PROBLEMS:END -->
