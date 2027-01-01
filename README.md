@@ -26,7 +26,7 @@ Each file has the problem, approach, solution, and complexity notes.
 ## Problems
 
 <!-- PROBLEMS:START -->
-**Solved: 5 / 100**
+**Solved: 6 / 100**
 
 | Day | Problem | Solution |
 |----:|---------|----------|
@@ -35,4 +35,5 @@ Each file has the problem, approach, solution, and complexity notes.
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [code](day_03_longest_substring_wo_repeat.py) |
 | 4 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | [code](day_04_longest_repeating_character_replacement.py) |
 | 5 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | [code](day_05_max_consecutive_ones_iii.py) |
+| 6 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | [code](day_06_minimum_size_subarray_sum.py) |
 <!-- PROBLEMS:END -->
